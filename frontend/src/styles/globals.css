@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 3 7 18;
+    --foreground: 243 244 246;
+  }
+
+  body {
+    @apply bg-gray-950 text-gray-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* React Flow overrides for dark theme */
+.react-flow__background {
+  background-color: rgb(3 7 18) !important;
+}
+
+.react-flow__minimap {
+  background-color: rgb(17 24 39) !important;
+  border: 1px solid rgb(55 65 81) !important;
+  border-radius: 8px !important;
+}
+
+.react-flow__controls {
+  border: 1px solid rgb(55 65 81) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.react-flow__controls button {
+  background-color: rgb(31 41 55) !important;
+  border-color: rgb(55 65 81) !important;
+  color: rgb(209 213 219) !important;
+}
+
+.react-flow__controls button:hover {
+  background-color: rgb(55 65 81) !important;
+}
+
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+
+/* SQL Viewer - highlight.js overrides */
+.sql-viewer .hljs {
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.sql-viewer code {
+  white-space: pre-wrap !important;
+  word-break: break-word;
+  tab-size: 4;
+}
